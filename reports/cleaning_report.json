@@ -1,0 +1,20 @@
+{
+  "raw_order_rows": 340249,
+  "utc_timestamp_rows": 102224,
+  "duplicate_rows_removed": 3702,
+  "test_rows_removed_after_deduplication": 900,
+  "cleaned_transaction_rows": 335647,
+  "cleaned_delivered_orders": 316981,
+  "status_counts_after_cleaning": {
+    "DELIVERED": 316981,
+    "REFUNDED": 10005,
+    "CANCELLED": 8661
+  },
+  "unparsed_timestamps_after_cleaning": 0,
+  "delivered_orders_by_city": {
+    "Bengaluru": 107135,
+    "Mumbai": 97030,
+    "Gurugram": 56772,
+    "Hyderabad": 56044
+  }
+}
